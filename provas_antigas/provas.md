@@ -15,6 +15,7 @@ Provas antigas que encontrei:
         - [2020](./P2/PTC3313_Controle-da-Elétrica/p2_ptc3313_2020.md)
         - [2021](./P2/PTC3313_Controle-da-Elétrica/p2_ptc3313_2021.md)
         - [2024](./P2/PTC3313_Controle-da-Elétrica/p2_ptc3313_2024.md)
+        - [2026](./P2/PTC3313_Controle-da-Elétrica/p2_ptc3313_2026.md)
 
 - PTC3020 (Controle da Comp)
     - P1
